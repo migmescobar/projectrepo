@@ -1,8 +1,5 @@
-def add_numbers(x, y):
+def add_numbers(a, b):
 
-    """Add two values and return the result."""
+    """Return the sum of two numbers."""
 
-    total = x + y
-
-    return total
-s
+    return a + b
